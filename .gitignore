@@ -1,0 +1,10 @@
+.envrc
+.env
+node_modules
+.goosehints
+.DS_Store
+logs
+data
+coverage
+.claude
+dist
